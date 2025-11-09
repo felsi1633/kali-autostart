@@ -1,0 +1,5 @@
+[Desktop Entry]
+Name=Terminal
+Exec=sh -c 'x-terminal-emulator -e "bash -c \"sudo apt update && sudo apt full-upgrade -y && sudo apt autoremove -y && sudo apt autoclean -y; exec bash\""'   
+Type=Application
+X-GNOME-Autostart-enabled=true   
