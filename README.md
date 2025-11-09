@@ -1,4 +1,4 @@
-# Kali Terminal Autostart update,upgrade,clean,remove example
+# Kali Terminal Autostart example for terminal updates
 
 This repo contains an example autostart `.desktop` file for Kali Linux (Xfce).
 
